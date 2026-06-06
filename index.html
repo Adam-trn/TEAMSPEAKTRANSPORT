@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Covoiturage | TeamSpeak</title>
+        <link rel="icon" href="img/icon.ico">
+        <link rel="stylesheet" href="css/index.css">
+
+        
+    </head>
+    <body>
+        <header>
+            <a href="index.html"><img id="Titre" src="img/Logo tete.svg" alt="Logo TeamSpeak" ></a>
+            <menu id="menu">
+                <a href="recherche.html"><li>RECHERCHE</li></a>
+                <a href="annonce.html"><li>POSTER UNE ANNONCE</li></a>
+            </menu>
+
+            <a href="login.html">
+                <div class="LOGIN">
+                <img src="img/Login.png" alt="">
+                <h3>LOGIN</h3>
+                </div>
+            </a>
+        </header>
+
+        <main>
+            <p class="Description">
+                Chez TeamSpeak, nous aimons optimiser tout ce qui peut l’être : les communications… et maintenant les trajets. 
+                <strong>L’idée de ce projet est donc de créer une plateforme interne de covoiturage</strong> permettant aux employés de partager leurs déplacements 
+                — parce qu’à défaut de partager un serveur vocal, on peut aussi partager une voiture.
+            </p>
+
+        <form class="form-recherche" action="recherche.html" method="GET">
+            <table>
+                <tr>
+                    <td><label for="depart">Départ</label></td>
+                    <td><input type="text" id="depart" name="depart" required></td>
+
+                    <td><label for="destination">Destination</label></td>
+                    <td><input type="text" id="destination" name="destination" required></td>
+
+                    <td><label for="date">Date</label></td>
+                    <td><input type="date" id="date" name="date" required></td>
+
+                    <td><label for="passagers">Passagers</label></td>
+                    <td><input type="number" id="passagers" name="passagers" min="1" max="5"></td>
+
+                    <td><button type ="submit">Rechercher</button></td>                
+                </tr>
+            </table>
+        </form>
+
+
+        <a href="annonce.html"><h3>Je souhaite poster une annonce.</h3></a>
+        
+        <section class="info-cards">
+            <article class="card" tabindex="0">
+                <div class="card-image">
+                    <img src="./img/scooter-svgrepo-com.svg" alt="Trottinette">
+                </div>
+                <div class="card-content">
+                    <h3>Location Trottinettes</h3>
+                    <div class="text-reveal">
+                        <p>L’entreprise met désormais en place un service interne de location de trottinettes destiné aux employés afin de faciliter les déplacements sur et autour du site. Rapprochez-vous de la direction pour les modalités.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card" tabindex="0">
+                <div class="card-image">
+                    <img src="./img/bus-3-svgrepo-com.svg" alt="bus">
+                </div>
+                <div class="card-content">
+                    <h3>Réductions Transports</h3>
+                    <div class="text-reveal">
+                        <p>L’entreprise propose également des réductions sur les transports en train et en bus afin de faciliter les déplacements quotidiens des employés. Contactez la direction pour vérifier votre éligibilité.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+        </main>
+        <footer>
+        <div class="footer-content">
+            <p>
+                Pour plus d’informations, consultez 
+                <a href="https://www.teamspeak.com/fr/" target="_blank">le site officiel de TeamSpeak</a>.
+            </p>
+            <ul class="footer-links">
+                <li><a href="mentionLegale.html">Mentions Légales</a></li>
+                <li>© 2025 TeamSpeak Transports</li>
+            </ul>
+        </div>
+        </footer>
+    </body>
+</html>

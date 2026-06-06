@@ -1,0 +1,319 @@
+/*var*/
+:root {
+    --bg-color: #0f1825;        /* fond principal */
+    --card-bg: #1b2a40;         /* fond des zones de contenu (cartes) */
+    --text-color: #ffffff;      /* txt blanc */
+    --accent-color: #4aa3ff;    /* bleu clair (Boutons, Liens) */
+    --hover-color: #338ceb;     /* bleu au survol */
+    --input-bg: #f3f4f6;        /* fond des champs de saisie */
+    --input-text: #1f2937;      /* texte dans les champs */
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-image: url('../img/hexes.png');
+    background-repeat: no-repeat;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6; 
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: var(--accent-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--hover-color);
+}
+
+/*header et menu*/
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 80px;
+    background: #0f1825;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#Titre { height: 55px; }
+
+#menu {
+    display: flex;
+    gap: 40px;            
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#menu li {
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    color: white;
+    transition: color 0.3s;
+}
+
+#menu a { 
+    color: inherit; 
+    text-decoration: none; 
+}
+#menu a:hover li { 
+    color: var(--accent-color);
+ }
+
+.LOGIN { 
+    display:
+     flex; 
+     align-items: 
+     center; gap: 
+     10px; 
+}
+.LOGIN img { 
+    width: 35px;
+    height: 35px;
+ }
+.LOGIN h3 {
+    margin: 0;
+    font-size: 16px; 
+    color: white;
+}
+
+
+
+
+/*principal */
+main {
+    flex: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.Description {
+    font-size: 1.1rem;
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+table, .card, .Login-form {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+th {
+    text-align: left;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+td {
+    padding: 10px;
+    vertical-align: middle;
+}
+
+/*cartes interractives*/
+.info-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    border: 1px solid rgba(255,255,255,0.05);
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    overflow: hidden;
+}
+
+.card:hover {
+    background-color: #233450;
+    transform: translateY(-3px);
+}
+
+.card-image img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-right: 20px;
+    filter: drop-shadow(0 0 5px rgba(255,255,255,0.2));
+}
+
+.card-content {
+    flex: 1;
+}
+
+.card h3 {
+    color: var(--accent-color);
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* Animation texte */
+.text-reveal {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: all 0.5s ease;
+}
+
+.text-reveal p {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    color: #ddd;
+    line-height: 1.4;
+}
+
+.card:focus .text-reveal, 
+.card:active .text-reveal {
+    max-height: 200px;
+    opacity: 1;
+}
+
+.card:focus {
+    outline: none;
+    border-color: var(--accent-color);
+}
+
+/* Titres intermédiaires (Liens) */
+main > a > h3 {
+    text-align: center;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: fit-content;
+    margin: 30px auto;
+    transition: transform 0.2s;
+}
+
+main > a:hover h3 {
+    transform: scale(1.05);
+    background-color: var(--hover-color);
+}
+
+/*formlairs*/
+label {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    font-size: 1rem;
+    outline: none;
+    transition: box-shadow 0.3s;
+}
+
+#passagers{
+    min-width: 125%;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px var(--accent-color);
+}
+
+button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    width: 100%;
+}
+
+button:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+
+/*footer*/
+footer {
+    background-color: #0a101a;
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-content p {
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.footer-links li {
+    display: inline-block;
+}
+
+footer a {
+    color: var(--accent-color);
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    opacity: 1;
+}

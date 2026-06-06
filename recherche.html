@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats | TeamSpeak</title>
+    <link rel="icon" href="img/icon.ico">
+    <link rel="stylesheet" href="css/recherche.css">
+</head>
+<body>
+    <header>
+            <a href="index.html"><img id="Titre" src="img/Logo tete.svg" alt="Logo TeamSpeak" ></a>
+            <menu id="menu">
+                <a href="index.html"><li>ACCUEIL</li></a>
+                <a href="annonce.html"><li>POSTER UNE ANNONCE</li></a>
+            </menu>
+
+            <a href="login.html">
+                <div class="LOGIN">
+                <img src="img/Login.png" alt="">
+                <h3>LOGIN</h3>
+                </div>
+            </a>
+        </header>
+
+        <main>
+            <div>
+                <div class="result">
+                    <table>
+                        <td class="heures">09:00 -> 13:00</td>
+                        <td class="trajet">douais -> lille-flandre</td>
+                        <td class="auteur">L. Dulas</td>
+                        <td class="places">2/4</td>
+                    </table>
+                </div>
+                <div class="result">
+                    <table>
+                        <td class="heures">06:30 -> 08:00</td>
+                        <td class="trajet">arras -> lille-flandre</td>
+                        <td class="auteur">M. Mart</td>
+                        <td class="places">3/5</td>
+                    </table>
+                </div>
+                <div class="result">
+                    <table>
+                        <td class="heures">07:20 -> 09:00</td>
+                        <td class="trajet">amsterdam -> lille-flandre</td>
+                        <td class="auteur">Z. Dupond</td>
+                        <td class="places">1/4</td>
+                    </table>
+                </div>
+                <div class="result">
+                    <table>
+                        <td class="heures">08:25 -> 09:10</td>
+                        <td class="trajet">douais -> lille-flandre</td>
+                        <td class="auteur">G. Boole</td>
+                        <td class="places">2/5</td>
+                    </table>
+                </div>
+                <div class="result">
+                    <table>
+                        <td class="heures">08:25 -> 09:10</td>
+                        <td class="trajet">douais -> lille-flandre</td>
+                        <td class="auteur">G. Boole</td>
+                        <td class="places">2/5</td>
+                    </table>
+                </div>
+                <div class="result">
+                    <table>
+                        <td class="heures">08:25 -> 09:10</td>
+                        <td class="trajet">douais -> lille-flandre</td>
+                        <td class="auteur">G. Boole</td>
+                        <td class="places">2/5</td>
+                    </table>
+                </div>
+            </div>
+
+            <form class="filtre_recherche" action="#" method="GET">
+                <h2>Filtre de recherche</h2>
+                
+                <fieldset>
+                    <label for="depart">Départ :</label>
+                    <input type="text" id="depart" name="depart" placeholder="Ville de départ" required>
+
+                    <label for="arrivee">Arrivée :</label>
+                    <input type="text" id="arrivee" name="arrivee" placeholder="Ville d'arrivée" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Partir / Arriver à</legend>
+
+                    <label><input type="radio" name="point" value="depart"> Partir</label>
+                    <label><input type="radio" name="point" value="arrivee"> Arriver</label>
+                    <label for="date"> à : </label>
+                    <input type="date" id="date" name="date" required>
+                </fieldset>
+
+                <button type="submit">Appliquer le filtre</button>
+            </form>
+
+
+        </main>
+
+        <footer>
+        <div class="footer-content">
+            <p>
+                Pour plus d’informations, consultez 
+                <a href="https://www.teamspeak.com/fr/" target="_blank">le site officiel de TeamSpeak</a>.
+            </p>
+            <ul class="footer-links">
+                <li><a href="mentionLegale.html">Mentions Légales</a></li>
+                <li>© 2025 TeamSpeak Transports</li>
+            </ul>
+        </div>
+        </footer>
+</body>
+</html>

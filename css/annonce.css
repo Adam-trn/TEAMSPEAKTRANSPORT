@@ -1,0 +1,121 @@
+:root {
+    --bg-color: #0f1825;        /* Fond principal */
+    --card-bg: #1b2a40;         /* Fond des zones de contenu (cartes) */
+    --text-color: #ffffff;      /* Texte blanc */
+    --accent-color: #4aa3ff;    /* Bleu clair (Boutons, Liens) */
+    --hover-color: #338ceb;     /* Bleu au survol */
+    --input-bg: #f3f4f6;        /* Fond des champs de saisie */
+    --input-text: #1f2937;      /* Texte dans les champs */
+}
+
+/* === BASE PAGE === */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* === LAYOUT PRINCIPAL === */
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('../img/hexes.png');
+    background-repeat: no-repeat;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Le contenu pousse le footer en bas */
+main {
+    flex: 1;
+}
+
+/* === HEADER === */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 80px;
+    background: #0f1825;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#Titre {
+    height: 55px;
+}
+
+#menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#menu li {
+    list-style: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    color: white;
+    transition: color 0.3s;
+}
+
+#menu a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#menu a:hover li {
+    color: var(--accent-color);
+}
+
+.LOGIN {
+    display: none;
+}
+
+/* === TABLES === */
+table {
+    width: 100%;
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+th {
+    text-align: left;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+td {
+    padding: 10px;
+    vertical-align: middle;
+}
+
+/* === FOOTER === */
+footer {
+    background-color: #0a101a;
+    padding: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}

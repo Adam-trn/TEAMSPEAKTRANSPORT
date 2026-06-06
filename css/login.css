@@ -1,0 +1,186 @@
+/*var*/
+:root {
+    --bg-color: #0f1825;        
+    --card-bg: #1b2a40;         
+    --text-color: #ffffff;      
+    --accent-color: #4aa3ff;    
+    --hover-color: #338ceb;     
+    --input-bg: #25334d;       
+    --input-text: #ffffff;     
+}
+
+/**/
+* { 
+    box-sizing: border-box;
+ }
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-image: url('../img/hexes.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a { 
+    text-decoration: none;
+     color: var(--accent-color);
+      transition: 0.3s; 
+    }
+a:hover { 
+    color: var(--hover-color);
+ }
+
+/*header*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 80px;
+    background: rgba(15, 24, 37, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+}
+
+#Titre {
+    height: 55px; 
+}
+
+#menu { 
+    display: flex; 
+    gap: 40px; 
+    list-style: none; 
+    padding: 0; 
+    margin: 0; 
+}
+
+#menu li { font-weight: bold;
+    cursor: pointer; 
+    color: white;
+    transition: 0.3s; 
+}
+
+#menu a {
+     color: inherit;
+}
+
+#menu a:hover li { 
+    color: var(--accent-color);
+ }
+
+
+.LOGIN { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+}
+.LOGIN img { width: 35px
+    ; height: 35px; 
+}
+.LOGIN h3 { margin: 0;
+     font-size: 16px;
+      color: white; 
+    }
+
+/* formulaire login */
+main {
+    flex: 1; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center; 
+    width: 100%;
+}
+
+.Login-form {
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin: 0; 
+}
+
+.input-box { margin-bottom: 20px; }
+
+.Login-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.Login-form input[type="text"],
+.Login-form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    font-size: 1rem;
+    outline: none;
+}
+
+.Login-form input:focus {
+    border-color: var(--accent-color);
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    font-size: 0.9rem;
+}
+
+.Login-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.Login-form button:hover {
+    background-color: var(--hover-color);
+}
+
+/* creer un compte */
+.register {
+    margin-top: 20px; 
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+/*footer*/
+footer {
+    background-color: #0a101a;
+    padding: 30px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}

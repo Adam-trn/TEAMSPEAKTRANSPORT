@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annonce | TeamSpeak</title>
+    <link rel="icon" href="img/icon.ico">
+    <link rel="stylesheet" href="css/annonce.css">
+</head>
+<body>
+       <header>
+            <a href="index.html"><img id="Titre" src="img/Logo tete.svg" alt="Logo TeamSpeak" ></a>
+            <menu id="menu">
+                <a href="index.html"><li>ACCUEIL</li></a>
+                <a href="recherche.html"><li>RECHERCHE</li></a>
+            </menu>
+
+            <a href="login.html">
+                <div class="LOGIN">
+                <img src="img/Login.png" alt="">
+                <h3>LOGIN</h3>
+                </div>
+            </a>
+        </header>  
+        
+        <main>
+            <form action="/poster-annonce" method="POST">
+
+<table border="1" cellspacing="0" cellpadding="8" style="width: 100%; max-width: 900px; margin: auto; border-collapse: collapse;">
+
+    <tr>
+        <td style="width: 50%;">
+            <label for="depart">Point de départ</label><br>
+            <input type="text" id="depart" name="depart" style="width: 95%;"  placeholder="Exemple : Lille" required>
+        </td>
+
+        <td style="width: 50%;">
+            <label for="destination">Destination</label><br>
+            <input type="text" id="destination" name="destination" style="width: 95%;" placeholder="Exemple : Paris" required>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <label for="date">Date du trajet</label><br>
+            <input type="date" id="date" name="date" style="width: 95%;" required>
+        </td>
+
+        <td>
+            <label for="heure">Heure de départ</label><br>
+            <input type="time" id="heure" name="heure" style="width: 95%;" required>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <label for="places">Places disponibles</label><br>
+            <input type="number" id="places" name="places" min="1" style="width: 95%;" min="1" max="4" required>
+        </td>
+
+        <td>
+            <label for="prix">Prix par personne (€)</label><br>
+            <input type="number" id="prix" name="prix" min="0" step="0.5" style="width: 95%;" required>
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2">
+            <label for="contact">Moyen de contact</label><br>
+            <input type="text" id="contact" name="contact" placeholder="Téléphone, TeamSpeak…" style="width: 98%;" required>
+        </td>
+    </tr>
+
+    <tr>
+        <td colspan="2">
+            <label for="commentaire">Commentaire / Informations supplémentaires</label><br>
+            <textarea id="commentaire" name="commentaire" rows="5" style="width: 98%;"></textarea>
+        </td>
+    </tr>
+
+</table>
+
+<div style="text-align: center; margin-top: 15px;">
+    <button type="submit">Publier l'annonce</button>
+</div>
+
+</form>
+
+        </main>
+    </body>
+        <footer>
+        <div class="footer-content">
+            <p>
+                Pour plus d’informations, consultez 
+                <a href="https://www.teamspeak.com/fr/" target="_blank">le site officiel de TeamSpeak</a>.
+            </p>
+            <ul class="footer-links">
+                <li><a href="mentionLegale.html">Mentions Légales</a></li>
+                <li>© 2025 TeamSpeak Transports</li>
+            </ul>
+        </div>
+        </footer>
+</html>

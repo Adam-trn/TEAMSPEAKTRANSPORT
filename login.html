@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Se connecter | TeamSpeak</title>
+    <link rel="icon" href="img/icon.ico">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    
+    <header>
+            <a href="index.html"><img id="Titre" src="img/Logo tete.svg" alt="Logo TeamSpeak" ></a>
+            <menu>
+                <a href="login.html">
+                <div class="LOGIN">
+                <img src="img/Login.png" alt="">
+                <h3>LOGIN</h3>
+                </div>
+                </a>
+            </menu>
+
+        </header>
+    <main>
+        <form class="Login-form" action="index.html" method="get">
+            <div class="input-box">
+                <label for="identifiant">Identifiant</label>
+                <input type="text" id="identifiant" name="identifiant" required>
+            </div>
+
+            <div class="input-box">
+                <label for="motdepasse">Mot de passe</label>
+                <input type="password" id="motdepasse" name="motdepasse" required>
+            </div>
+
+            <div class="checkbox">
+                <label>Je ne suis pas un robot</label>
+                <input type="checkbox" name="robot" required>
+            </div>
+
+            <button type="submit" class="login">Se connecter</button>
+        </form>
+        <div class="register">
+            <p>Pas de Compte ? <a href=""><strong>Créer un compte.</strong></a></p>
+        </div>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>
+                Pour plus d’informations, consultez 
+                <a href="https://www.teamspeak.com/fr/" target="_blank">le site officiel de TeamSpeak</a>.
+            </p>
+            <ul class="footer-links">
+                <li><a href="mentionLegale.html">Mentions Légales</a></li>
+                <li>© 2025 TeamSpeak Transports</li>
+            </ul>
+        </div>
+        </footer>
+</body>
+</html>
+

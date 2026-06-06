@@ -1,0 +1,241 @@
+/* --- VARIABLES (Pour gérer les couleurs facilement) --- */
+:root {
+    --bg-color: #0f1825;        /* Fond principal */
+    --card-bg: #1b2a40;         /* Fond des zones de contenu (cartes) */
+    --text-color: #ffffff;      /* Texte blanc */
+    --accent-color: #4aa3ff;    /* Bleu clair (Boutons, Liens) */
+    --hover-color: #338ceb;     /* Bleu au survol */
+    --input-bg: #f3f4f6;        /* Fond des champs de saisie */
+    --input-text: #1f2937;      /* Texte dans les champs */
+}
+
+/*bases*/
+* {
+    box-sizing: border-box; /* Permet de mieux gérer les dimensions */
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Police plus moderne */
+    background-image: url('../img/hexes.png');
+    background-repeat: no-repeat;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6; /* Meilleure lisibilité du texte */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: var(--accent-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--hover-color);
+}
+
+/*Header*/
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 80px;
+    background: #0f1825;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Petite séparation subtile */
+}
+
+#Titre {
+    height: 55px;
+}
+
+#menu {
+    display: flex;
+    gap: 40px;            
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#menu li {
+    list-style: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    color: white; /* Force le blanc par défaut */
+    transition: color 0.3s;
+}
+
+#menu a {
+    text-decoration: none;
+    color: inherit; /* Hérite de la couleur du li */
+}
+
+#menu a:hover li {
+    color: #4aa3ff; 
+}
+
+.LOGIN {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.LOGIN img {
+    width: 35px;
+    height: 35px;
+}
+
+.LOGIN h3 {
+    color: white;
+    margin: 0;
+    font-size: 16px;
+}
+
+/* principal*/
+main {
+    display: flex;
+    justify-content: space-around;
+    
+    flex: 1; 
+    max-width: 1100px; 
+    margin: 0 auto; 
+    padding: 40px 20px;
+    width: 100%;
+}
+
+
+table {
+    width: 100%;
+    background-color: var(--card-bg); 
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px; 
+    border-collapse: separate;
+    border-spacing: 0 10px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); 
+}
+
+th {
+    text-align: left;
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+td {
+    padding: 10px;
+    vertical-align: middle;
+}
+
+
+/* titres intermédiaires (Liens "Poster une annonce") */
+main > a > h3 {
+    text-align: center;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: fit-content;
+    margin: 30px auto;
+    transition: transform 0.2s;
+}
+
+main > a:hover h3 {
+    transform: scale(1.05);
+    background-color: var(--hover-color);
+}
+
+
+/* labels et formulaires */
+label {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* saisie (Input) */
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="number"] {
+    width: 100%;
+    min-width: 50px;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--input-bg);
+    color: var(--input-text);
+    font-size: 1rem;
+    outline: none;
+    transition: box-shadow 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px var(--accent-color);
+}
+
+
+button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    width: 100%; 
+}
+
+button:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+/* footer*/
+footer {
+    background-color: #0a101a;
+    padding: 40px 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-content p {
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    margin-top: 10px;
+}
+
+.footer-links li {
+    display: inline-block;
+}
+
+footer a {
+    color: var(--accent-color); /* Utilise ton bleu */
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    opacity: 1;
+}
